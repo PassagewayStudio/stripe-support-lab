@@ -11,7 +11,7 @@ jobs:
         working-directory: receiver
       - run: npm test
         working-directory: receiver
-    secret-scan:
+  secret-scan:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
